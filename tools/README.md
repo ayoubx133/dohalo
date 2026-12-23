@@ -55,8 +55,6 @@ python3 tools/build.py --refresh --force my-new-game
 
 For a game that is live now but got its pictures from `tools/local.json`, delete its entry there first, so that the pictures come from the App Store.
 
-Mira World and Naya World have no screenshots yet. When their store pictures are ready, add them in `tools/local.json`, fill `shots` in `tools/games.json` and build.
-
 ## Home page
 
 - `hero` in `games.json` holds the slides after the key art. A slide needs three pictures in `img/hero/`: `<slug>.avif` 1400 x 1044, `<slug>-mid.avif` 1400 x 667 and `<slug>-tall.avif` 900 x 981, cut from a screenshot without game buttons in the way.
