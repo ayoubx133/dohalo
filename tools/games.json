@@ -1,0 +1,125 @@
+{
+ "site": {
+  "name": "Dohalo Games",
+  "person": "Doha Harf",
+  "url": "https://dohalo.com",
+  "email": "support@dohalo.com",
+  "artist": "6835647124",
+  "countries": 147,
+  "types": [
+   [
+    "craft",
+    "Craft worlds"
+   ],
+   [
+    "action",
+    "Action"
+   ],
+   [
+    "driving",
+    "Driving"
+   ],
+   [
+    "life",
+    "Life and dress up"
+   ],
+   [
+    "build",
+    "Build and decorate"
+   ],
+   [
+    "adventure",
+    "Adventure"
+   ],
+   [
+    "scary",
+    "Scary and sneaky"
+   ],
+   [
+    "pets",
+    "Pets"
+   ],
+   [
+    "puzzle",
+    "Puzzle"
+   ],
+   [
+    "strategy",
+    "Strategy"
+   ],
+   [
+    "party",
+    "Party and music"
+   ]
+  ]
+ },
+ "hero": [
+  {"slug": "dino-craft-island-builder", "title": "Ride what you hatched.", "text": "Raise 8 blocky dinosaurs, ride them across 5 islands and build a city of your own."},
+  {"slug": "mallow-virtual-pet", "title": "Somebody is hungry again.", "text": "An axolotl with seven rooms, 15 mini games, a potion lab and a very big appetite."},
+  {"slug": "stick-legends-super-ki-war", "title": "Charge up. Let it fly.", "text": "24 stick warriors with 3 forms each, 72 story stages and beams that crash into each other."},
+  {"slug": "grandma-horror-hide-and-escape", "title": "Shh. She hears everything.", "text": "Find the keys, hide under the bed and get out of the house before your days run out."},
+  {"slug": "planet-smash-destruction-3d", "title": "Break a planet. Or all 14.", "text": "24 tools, from a laser to a black hole. Every hit leaves craters, lava and loose chunks of crust."}
+ ],
+ "featured": [
+  {"slug": "blocky-city-teen-craft", "line": "Your own blocky city. Build the house, drive the car, throw the party."},
+  {"slug": "paper-doll-diy-dress-up-diary", "line": "Make up, dress up, then sew the outfit yourself."},
+  {"slug": "neon-stickman-duel", "shot": 2, "line": "Four players, one device, zero mercy."},
+  {"slug": "casablanca-craft-crime-world", "line": "Helicopters, fast cars and donkey carts."},
+  {"slug": "one-block-craft-sky-island", "line": "One magic block, one fox and a whole sky to build in."}
+ ],
+ "orbit": ["craft-fire-rescue-city-heroes", "mallow-virtual-pet", "craft-pirates-treasure-island", "neon-stickman-duel", "cute-craft-pastel-block-world", "superhero-craft-city-rescue", "craft-cat-army-tower-battle"],
+ "games": [
+  {"id": "6850012094", "slug": "stick-legends-super-ki-war", "subtitle": "Stickman fights with ki forms", "kind": "Fighting", "types": ["action"], "credits": "credits-stick-legends.html", "shots": [2, 3, 1, 4, 5, 6], "color": "#2b2a8c"},
+  {"id": "6848830583", "slug": "grandma-horror-hide-and-escape", "subtitle": "Sneak Out of the Creepy House", "kind": "Horror", "types": ["scary"], "credits": "credits-grandma-horror-hide-escape.html", "shots": [3, 1, 8, 6, 4, 7], "color": "#231f2b"},
+  {"id": "6848784785", "slug": "planet-smash-destruction-3d", "subtitle": "Destroy Worlds, Smash Planets", "kind": "Destruction", "types": ["action"], "credits": "credits-planet-smash.html", "shots": [2, 1, 3, 4, 7, 6], "color": "#16206b"},
+  {"id": "6848830160", "slug": "mallow-virtual-pet", "subtitle": "Raise a Cute Axolotl Friend", "kind": "Virtual pet", "types": ["pets"], "credits": "credits-mallow-virtual-pet.html", "shots": [1, 2, 3, 5, 4, 8], "color": "#b8235f"},
+  {"id": "6848830616", "slug": "paper-doll-diy-dress-up-diary", "subtitle": "Makeup & Home Makeover", "kind": "Dress up", "types": ["life"], "credits": "credits-paper-doll-diy-dress-up-diary.html", "portrait": true, "shots": [2, 1, 3, 5, 7, 4], "color": "#8a2f9e"},
+  {"id": "6848830041", "slug": "neon-stickman-duel", "subtitle": "Ragdoll Fights for 1-4 Players", "kind": "Fighting", "types": ["action", "party"], "credits": "credits-neon-stickman-duel.html", "shots": [2, 1, 3, 6, 5, 4], "color": "#8f0f5f"},
+  {"id": "6847646076", "slug": "craft-party-4-player-games", "subtitle": "Mini Games for 1 to 4 Players", "kind": "Party game", "types": ["craft", "party"], "credits": "credits-craft-party.html", "shots": [1, 3, 5, 2, 7, 6], "color": "#1553c7"},
+  {"id": "6847646386", "slug": "craft-home-flip-fix-and-sell", "subtitle": "Fix Up Old Houses and Sell", "kind": "Renovation", "types": ["craft", "build"], "credits": "credits-home-flip.html", "shots": [1, 3, 5, 2, 6], "color": "#256c2b"},
+  {"id": "6847646369", "slug": "craft-prank-grumpy-teacher", "subtitle": "Sneak Next Door and Prank Her", "kind": "Stealth comedy", "types": ["craft", "scary"], "credits": "credits-craft-prank.html", "shots": [3, 1, 5, 2, 6], "color": "#0c6a70"},
+  {"id": "6847646266", "slug": "craft-sneak-out-grounded-kid", "subtitle": "Tiptoe and Hide From Mom & Dad", "kind": "Stealth", "types": ["craft", "scary"], "credits": "credits-craft-sneak.html", "shots": [6, 1, 3, 4, 2], "color": "#27407f"},
+  {"id": "6846896578", "slug": "creepy-house-craft-escape", "subtitle": "Find Keys, Hide and Escape", "kind": "Horror", "types": ["craft", "scary"], "credits": "credits-craft-house.html", "shots": [2, 1, 6, 4, 3], "color": "#1a2450"},
+  {"id": "6847364772", "slug": "craft-cat-army-tower-battle", "subtitle": "Cute Cats vs Dogs Lane Defense", "kind": "Strategy", "types": ["craft", "strategy", "pets"], "credits": "credits-cat-army.html", "shots": [1, 3, 5, 4, 2], "color": "#1a62b5"},
+  {"id": "6847364886", "slug": "craft-doll-maker-anime-story", "subtitle": "Dress Up Chibi Dolls & Stories", "kind": "Character maker", "types": ["craft", "life"], "credits": "credits-doll-maker.html", "shots": [2, 3, 1, 5, 6], "color": "#6a3bb5"},
+  {"id": "6847137136", "slug": "craft-ragdoll-physics-lab", "subtitle": "Fling, Bounce and POOF Buddies", "kind": "Physics sandbox", "types": ["craft", "action"], "credits": "credits-craft-ragdoll.html", "shots": [1, 3, 4, 5, 2], "color": "#3f6b08"},
+  {"id": "6847364877", "slug": "craft-beat-battle-rhythm-duel", "subtitle": "Tap to the Beat, Win the Duel", "kind": "Music", "types": ["craft", "party"], "credits": "credits-beat-battle.html", "shots": [1, 3, 4, 2, 6], "color": "#7d1ea3"},
+  {"id": "6847136887", "slug": "craft-school-teen-life-story", "subtitle": "Classes, Friends, Campus Fun", "kind": "School life", "types": ["craft", "life"], "credits": "credits-craft-school.html", "shots": [1, 3, 4, 2, 5], "color": "#12566f"},
+  {"id": "6847364980", "slug": "craft-castle-survive-and-defend", "subtitle": "Build a Town, Hold the Walls", "kind": "Strategy", "types": ["craft", "strategy"], "credits": "credits-craft-castle.html", "shots": [1, 3, 2, 4, 5], "color": "#1f6436"},
+  {"id": "6847365018", "slug": "craft-empire-kingdom-wars", "subtitle": "Build a City, Train an Army", "kind": "Strategy", "types": ["craft", "strategy", "build"], "credits": "credits-craft-empire.html", "shots": [1, 3, 4, 2, 6], "color": "#2443a8"},
+  {"id": "6847365116", "slug": "craft-night-shift-toy-factory", "subtitle": "Night Guard Survival to 6 AM", "kind": "Horror", "types": ["craft", "scary"], "credits": "credits-night-shift.html", "shots": [6, 1, 4, 2, 3], "color": "#0f4a4a"},
+  {"id": "6847363601", "slug": "craft-home-designer-big-city", "subtitle": "Decorate Rooms, Build a City", "kind": "Home design", "types": ["craft", "build", "life"], "credits": "credits-home-designer.html", "shots": [2, 1, 3, 4, 6], "color": "#b03a78"},
+  {"id": "6847137102", "slug": "craft-builder-dream-city", "subtitle": "Build Your City Block by Block", "kind": "Building", "types": ["craft", "build"], "credits": "credits-craft-builder.html", "shots": [2, 3, 1, 4, 5], "color": "#0f5fae"},
+  {"id": "6847137128", "slug": "one-block-craft-sky-island", "subtitle": "Mine, Craft, Build in the Sky", "kind": "Building", "types": ["craft", "build", "adventure"], "credits": "credits-one-block.html", "shots": [3, 1, 2, 6, 5], "color": "#6a4bb0"},
+  {"id": "6847364627", "slug": "cute-craft-pastel-block-world", "subtitle": "Build, Befriend and Ride", "kind": "Building", "types": ["craft", "build", "adventure"], "credits": "credits-cute-craft.html", "shots": [6, 1, 3, 4, 2], "color": "#9040a8"},
+  {"id": "6846882251", "slug": "superhero-craft-city-rescue", "subtitle": "Fly, Rescue and Save the City", "kind": "Open world", "types": ["craft", "action", "adventure"], "credits": "credits-craft-hero.html", "shots": [3, 1, 7, 5, 4], "color": "#b51f2e"},
+  {"id": "6846856243", "slug": "craft-battle-island-survival", "subtitle": "Drop, Loot, Build and Survive", "kind": "Survival", "types": ["craft", "action"], "credits": "credits-craft-battle.html", "shots": [1, 3, 8, 4, 6], "color": "#475c16"},
+  {"id": "6847080076", "slug": "craft-life-my-pretend-town", "subtitle": "Play Pretend in a Blocky Town", "kind": "Pretend play", "types": ["craft", "life"], "credits": "credits-craft-life.html", "shots": [4, 1, 6, 2, 5], "color": "#c03a63"},
+  {"id": "6847079863", "slug": "craft-fighter-dojo-legends", "subtitle": "Kick, Punch and Win the Belt", "kind": "Fighting", "types": ["craft", "action"], "credits": "credits-craft-fighter.html", "shots": [1, 2, 3, 4, 5], "color": "#17459c"},
+  {"id": "6846816595", "slug": "craft-snow-town-build-and-drive", "subtitle": "Holiday Gifts, Lights & Cars", "kind": "Open world", "types": ["craft", "driving"], "credits": "credits-craft-snow.html", "shots": [2, 7, 3, 5, 6], "color": "#1a5f8c"},
+  {"id": "6846870573", "slug": "girly-craft-pink-dream-town", "subtitle": "Bake, Decorate and Drive Pink", "kind": "Open world", "types": ["craft", "life"], "credits": "credits-craft-girly.html", "shots": [4, 5, 1, 6, 2], "color": "#c21873"},
+  {"id": "6846618996", "slug": "craft-prison-escape-island", "subtitle": "Sneak, Dig and Break Out", "kind": "Escape", "types": ["craft", "scary", "adventure"], "credits": "credits-craft-prison.html", "shots": [3, 8, 1, 5, 4], "color": "#37415a"},
+  {"id": "6846600693", "slug": "craft-pirates-treasure-island", "subtitle": "Pirate Ship Sailing Adventure", "kind": "Open world", "types": ["craft", "adventure"], "credits": "credits-craft-pirate.html", "shots": [5, 6, 7, 4, 3], "color": "#0a5a75"},
+  {"id": "6846627980", "slug": "craft-pet-world-rescue-town", "subtitle": "Rescue, Care and Adopt Pets", "kind": "Pet rescue", "types": ["craft", "pets"], "credits": "credits-craft-pet.html", "shots": [1, 5, 2, 6, 8], "color": "#12705a"},
+  {"id": "6846608242", "slug": "craft-wild-west-cowboy-town", "subtitle": "Cowboy Horse Riding Adventure", "kind": "Open world", "types": ["craft", "adventure"], "credits": "credits-craft-west.html", "shots": [1, 3, 6, 5, 8], "color": "#a53f17"},
+  {"id": "6846395032", "slug": "casablanca-craft-crime-world", "subtitle": "Shoot, Drive and Rule Turfs", "kind": "Open world", "types": ["craft", "action", "driving"], "credits": "credits-gang-city.html", "shots": [6, 3, 4, 7, 10], "color": "#0e6b3c"},
+  {"id": "6846474614", "slug": "craft-zombie-city-survive", "subtitle": "Blocky Zombie Survival Shooter", "kind": "Survival", "types": ["craft", "action"], "credits": "credits-craft-zombie.html", "shots": [2, 5, 8, 1, 3], "color": "#8c3410"},
+  {"id": "6846514929", "slug": "craft-farm-life-village", "subtitle": "Grow Crops and Raise Animals", "kind": "Farming", "types": ["craft", "build"], "credits": "credits-craft-farm.html", "shots": [1, 2, 4, 3, 7], "color": "#2e6d22"},
+  {"id": "6846456782", "slug": "craft-police-city-patrol", "subtitle": "Chase Cars and Arrest Crooks", "kind": "Open world", "types": ["craft", "action", "driving"], "credits": "credits-craft-police.html", "shots": [1, 4, 2, 7, 8], "color": "#1b3a8a"},
+  {"id": "6846524336", "slug": "craft-fire-rescue-city-heroes", "subtitle": "Firefighter Truck Simulator", "kind": "Open world", "types": ["craft", "driving", "adventure"], "credits": "credits-craft-fire.html", "shots": [2, 1, 3, 5, 6], "color": "#b3240f"},
+  {"id": "6846096124", "slug": "dino-craft-island-builder", "subtitle": "Hatch, Ride and Build a City", "kind": "Building", "types": ["craft", "build", "adventure", "pets"], "lead": 2, "credits": "credits-dino-craft.html", "shots": [1, 3, 4, 2, 5, 6], "color": "#0a6b57"},
+  {"id": "6846420334", "slug": "gang-city", "subtitle": "Steal Cars, Rule the Streets", "kind": "Open world", "types": ["craft", "action", "driving"], "credits": "credits-crime-city.html", "shots": [3, 2, 4, 6, 9], "color": "#5e1f8f"},
+  {"id": "6845999871", "slug": "blocky-city-teen-craft", "subtitle": "Build, Drive, Work and Party", "kind": "Open world", "types": ["craft", "life", "driving"], "credits": "credits-blocky-city.html", "shots": [1, 8, 4, 7, 10, 3], "color": "#0b6884"},
+  {"id": "6835647122", "slug": "speed-bump-wreck-lab", "subtitle": "Car Crash Traps and Derby", "kind": "Crash racing", "types": ["driving"], "credits": "credits.html", "portrait": true, "iap": false, "shots": [1, 2, 3, 4, 5, 6], "color": "#2c3140"},
+  {"id": "6851169861", "slug": "ember-kingdom-royal-puzzle", "name": "Ember Kingdom: Royal Puzzle", "subtitle": "Match 3 & Restore the Castle", "kind": "Match 3 puzzle", "types": ["puzzle"], "credits": "", "portrait": true, "shots": [4, 1, 2, 7, 3], "color": "#0c5f3f"},
+  {"id": "6848830432", "slug": "mira-world-town-life-games", "name": "Mira World: Town Life Games", "subtitle": "Pretend Play House & Stories", "kind": "Pretend play", "types": ["life"], "credits": "", "shots": [], "color": "#7445bd"},
+  {"id": "6851170008", "slug": "capybara-kobi-talking-pet", "name": "Capybara Kobi: Talking Pet", "subtitle": "Virtual Pet Care & Mini Games", "kind": "Talking pet", "types": ["pets"], "credits": "", "portrait": true, "shots": [1, 3, 2, 4, 5], "color": "#0a6e78"},
+  {"id": "6850012467", "slug": "street-coast-car-racing-3d", "name": "Street Coast: Car Racing 3D", "subtitle": "Drive, drift and tune 3D cars", "kind": "Racing", "types": ["driving"], "credits": "credits-street-coast.html", "shots": [1, 2, 3, 5, 4], "color": "#3f1f9c"},
+  {"id": "6848830737", "slug": "naya-world-my-life", "name": "Naya World: My Life", "subtitle": "Home Design & Town Stories", "kind": "Home design", "types": ["life", "build"], "credits": "", "shots": [], "color": "#1d7040"},
+  {"id": "6850011915", "slug": "candy-swing-feed-the-pet", "name": "Candy Swing: Feed the Pet", "subtitle": "Cute Rope Physics Puzzle", "kind": "Rope puzzle", "types": ["puzzle", "pets"], "credits": "credits-candy-swing.html", "portrait": true, "shots": [1, 2, 5, 6, 8], "color": "#0f6db5"},
+  {"id": "6851169668", "slug": "tile-cove-match-3-island", "name": "Tile Cove: Match 3 Island", "subtitle": "Triple Tile Puzzle & Repair", "kind": "Tile puzzle", "types": ["puzzle"], "credits": "", "portrait": true, "shots": [2, 1, 4, 6, 5], "color": "#24407a"},
+  {"id": "6850012622", "slug": "pillow-clash-2-player-games", "name": "Pillow Clash: 2 Player Games", "subtitle": "Mini Games for Friends", "kind": "Party game", "types": ["party"], "credits": "credits-pillow-clash.html", "portrait": true, "shots": [1, 2, 3, 5, 6], "color": "#b8202b"},
+  {"id": "6850012046", "slug": "parking-boss-car-driving-3d", "name": "Parking Boss: Car Driving 3D", "subtitle": "Real Car Simulator, Open City", "kind": "Driving", "types": ["driving"], "credits": "credits-parking-boss.html", "shots": [1, 2, 3, 5, 7], "color": "#a3161f"},
+  {"id": "6847861299", "slug": "craft-market-shop-simulator", "name": "Craft Market: Shop Simulator", "subtitle": "Run Your Own Blocky Store", "kind": "Shop simulator", "types": ["craft", "build"], "credits": "credits-craft-market.html", "shots": [1, 2, 3, 5, 4], "color": "#1e6f2b"}
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "blocky-city-teen-craft": {
+  "deep": "#0b6884",
+  "live": true,
+  "pale": "#eaf6fb"
+ },
+ "candy-swing-feed-the-pet": {
+  "deep": "#0f6db5",
+  "live": false,
+  "pale": "#ecf4fd"
+ },
+ "capybara-kobi-talking-pet": {
+  "deep": "#0a6e78",
+  "live": false,
+  "pale": "#eaf6f8"
+ },
+ "casablanca-craft-crime-world": {
+  "deep": "#0e6b3c",
+  "live": true,
+  "pale": "#ebf7ee"
+ },
+ "craft-battle-island-survival": {
+  "deep": "#475c16",
+  "live": true,
+  "pale": "#f1f5ea"
+ },
+ "craft-beat-battle-rhythm-duel": {
+  "deep": "#7d1ea3",
+  "live": true,
+  "pale": "#f9effe"
+ },
+ "craft-builder-dream-city": {
+  "deep": "#0f5fae",
+  "live": true,
+  "pale": "#edf4fd"
+ },
+ "craft-castle-survive-and-defend": {
+  "deep": "#1f6436",
+  "live": true,
+  "pale": "#ecf7ee"
+ },
+ "craft-cat-army-tower-battle": {
+  "deep": "#1a62b5",
+  "live": true,
+  "pale": "#edf4fd"
+ },
+ "craft-doll-maker-anime-story": {
+  "deep": "#6a3bb5",
+  "live": true,
+  "pale": "#f4f1ff"
+ },
+ "craft-empire-kingdom-wars": {
+  "deep": "#2443a8",
+  "live": true,
+  "pale": "#eff3fe"
+ },
+ "craft-farm-life-village": {
+  "deep": "#2e6d22",
+  "live": true,
+  "pale": "#ecf7ea"
+ },
+ "craft-fighter-dojo-legends": {
+  "deep": "#17459c",
+  "live": true,
+  "pale": "#eef4fe"
+ },
+ "craft-fire-rescue-city-heroes": {
+  "deep": "#b3240f",
+  "live": true,
+  "pale": "#fdf0ee"
+ },
+ "craft-home-designer-big-city": {
+  "deep": "#b03a78",
+  "live": true,
+  "pale": "#feeff5"
+ },
+ "craft-home-flip-fix-and-sell": {
+  "deep": "#256c2b",
+  "live": true,
+  "pale": "#ecf7ec"
+ },
+ "craft-life-my-pretend-town": {
+  "deep": "#c03a63",
+  "live": true,
+  "pale": "#fdf0f2"
+ },
+ "craft-market-shop-simulator": {
+  "deep": "#1e6f2b",
+  "live": false,
+  "pale": "#ebf7eb"
+ },
+ "craft-night-shift-toy-factory": {
+  "deep": "#0f4a4a",
+  "live": true,
+  "pale": "#edf5f5"
+ },
+ "craft-party-4-player-games": {
+  "deep": "#1553c7",
+  "live": true,
+  "pale": "#eef4fe"
+ },
+ "craft-pet-world-rescue-town": {
+  "deep": "#12705a",
+  "live": true,
+  "pale": "#eaf7f2"
+ },
+ "craft-pirates-treasure-island": {
+  "deep": "#0a5a75",
+  "live": true,
+  "pale": "#ebf5fa"
+ },
+ "craft-police-city-patrol": {
+  "deep": "#1b3a8a",
+  "live": true,
+  "pale": "#eff4fd"
+ },
+ "craft-prank-grumpy-teacher": {
+  "deep": "#0c6a70",
+  "live": true,
+  "pale": "#eaf6f7"
+ },
+ "craft-prison-escape-island": {
+  "deep": "#37415a",
+  "live": true,
+  "pale": "#f1f3f8"
+ },
+ "craft-ragdoll-physics-lab": {
+  "deep": "#3f6b08",
+  "live": true,
+  "pale": "#eef7e9"
+ },
+ "craft-school-teen-life-story": {
+  "deep": "#12566f",
+  "live": true,
+  "pale": "#ecf5fa"
+ },
+ "craft-sneak-out-grounded-kid": {
+  "deep": "#27407f",
+  "live": true,
+  "pale": "#eff4fd"
+ },
+ "craft-snow-town-build-and-drive": {
+  "deep": "#1a5f8c",
+  "live": true,
+  "pale": "#ebf5fd"
+ },
+ "craft-wild-west-cowboy-town": {
+  "deep": "#a53f17",
+  "live": true,
+  "pale": "#fdf0ec"
+ },
+ "craft-zombie-city-survive": {
+  "deep": "#8c3410",
+  "live": true,
+  "pale": "#fef0eb"
+ },
+ "creepy-house-craft-escape": {
+  "deep": "#1a2450",
+  "live": true,
+  "pale": "#f0f3fd"
+ },
+ "cute-craft-pastel-block-world": {
+  "deep": "#9040a8",
+  "live": true,
+  "pale": "#faeffe"
+ },
+ "dino-craft-island-builder": {
+  "deep": "#0a6b57",
+  "live": true,
+  "pale": "#ebf7f2"
+ },
+ "ember-kingdom-royal-puzzle": {
+  "deep": "#0c5f3f",
+  "live": false,
+  "pale": "#ebf7f0"
+ },
+ "gang-city": {
+  "deep": "#5e1f8f",
+  "live": true,
+  "pale": "#f6f1fe"
+ },
+ "girly-craft-pink-dream-town": {
+  "deep": "#c21873",
+  "live": true,
+  "pale": "#ffeff4"
+ },
+ "grandma-horror-hide-and-escape": {
+  "deep": "#231f2b",
+  "live": true,
+  "pale": "#f4f3f6"
+ },
+ "mallow-virtual-pet": {
+  "deep": "#b8235f",
+  "live": true,
+  "pale": "#fdf0f2"
+ },
+ "mira-world-town-life-games": {
+  "deep": "#7445bd",
+  "live": false,
+  "pale": "#f5f1ff"
+ },
+ "naya-world-my-life": {
+  "deep": "#1d7040",
+  "live": false,
+  "pale": "#ebf7ee"
+ },
+ "neon-stickman-duel": {
+  "deep": "#8f0f5f",
+  "live": true,
+  "pale": "#feeff5"
+ },
+ "one-block-craft-sky-island": {
+  "deep": "#6a4bb0",
+  "live": true,
+  "pale": "#f4f1ff"
+ },
+ "paper-doll-diy-dress-up-diary": {
+  "deep": "#8a2f9e",
+  "live": true,
+  "pale": "#faeffd"
+ },
+ "parking-boss-car-driving-3d": {
+  "deep": "#a3161f",
+  "live": false,
+  "pale": "#fdf0ef"
+ },
+ "pillow-clash-2-player-games": {
+  "deep": "#b8202b",
+  "live": false,
+  "pale": "#fdf0ef"
+ },
+ "planet-smash-destruction-3d": {
+  "deep": "#16206b",
+  "live": true,
+  "pale": "#f0f3fc"
+ },
+ "speed-bump-wreck-lab": {
+  "deep": "#2c3140",
+  "live": true,
+  "pale": "#f2f3f6"
+ },
+ "stick-legends-super-ki-war": {
+  "deep": "#2b2a8c",
+  "live": true,
+  "pale": "#f0f3fd"
+ },
+ "street-coast-car-racing-3d": {
+  "deep": "#3f1f9c",
+  "live": false,
+  "pale": "#f2f2fd"
+ },
+ "superhero-craft-city-rescue": {
+  "deep": "#b51f2e",
+  "live": true,
+  "pale": "#fdf0ef"
+ },
+ "tile-cove-match-3-island": {
+  "deep": "#24407a",
+  "live": false,
+  "pale": "#eff4fc"
+ }
+}
