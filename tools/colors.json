@@ -19,6 +19,11 @@
   "live": true,
   "pale": "#ebf7ee"
  },
+ "clash-of-fighters-anime-brawl": {
+  "deep": "#8c1420",
+  "live": false,
+  "pale": "#fdf0ef"
+ },
  "craft-battle-island-survival": {
   "deep": "#475c16",
   "live": true,
