@@ -16,6 +16,7 @@ import math
 import os
 import re
 import sys
+import time
 import urllib.request
 
 import pictures
@@ -68,7 +69,7 @@ def refresh():
     ids = [g['id'] for g in CFG['games']]
     store = pictures.load('store.json', {})
     for i in range(0, len(ids), 40):
-        u = 'https://itunes.apple.com/lookup?country=us&limit=200&id=' + ','.join(ids[i:i + 40])
+        u = 'https://itunes.apple.com/lookup?country=us&limit=200&id=' + ','.join(ids[i:i + 40]) + '&t=%d' % time.time()  # the t keeps old copies away
         for x in json.load(urllib.request.urlopen(u, timeout=60))['results']:
             key = str(x['trackId'])
             if key not in store:
