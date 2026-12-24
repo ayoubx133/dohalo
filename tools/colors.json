@@ -181,7 +181,7 @@
  },
  "ember-kingdom-royal-puzzle": {
   "deep": "#0c5f3f",
-  "live": false,
+  "live": true,
   "pale": "#ebf7f0"
  },
  "football-kick-soccer-star-3d": {
@@ -286,7 +286,7 @@
  },
  "tile-cove-match-3-island": {
   "deep": "#24407a",
-  "live": false,
+  "live": true,
   "pale": "#eff4fc"
  },
  "tricky-puzzle-brain-test-game": {
