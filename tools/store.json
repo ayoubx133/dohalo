@@ -1087,5 +1087,30 @@
   ],
   "updated": "2026-12-23",
   "version": "1.0"
+ },
+ "6850012622": {
+  "age": "9+",
+  "bytes": 13945856,
+  "description": "One phone. Two players. Endless rematches.\n\nPillow Clash is a big collection of quick mini games made for two people sharing one phone or tablet. Each player holds their own side of the screen, every instruction faces the right player, and both of you play at the same time with real multi touch. No friend around? Every single game has a CPU opponent with Easy, Normal and Hard skill.\n\n28 MINI GAMES\nSport: Table Tennis, Air Hockey, Penalty Shootout, Bumper Soccer, Hoop Shot, Mini Golf, Pocket Pool, Turbo Track and Target Archery.\nAction: Sumo Shove, Snake Duel, Toy Tanks, Pillow Knights, Star Pilots, Hot Potato, Paint Rush and Gold Hook.\nReflex: Quick Draw, Tug of War, Slap Hands, Whack Moles, Flap Race, Tower Stack and Candy Lick.\nBrain: Tic Tac Toe, Four in a Row, Memory Match and Copy Cat.\n\nIn Pool, Golf and the board games the screen shows whose turn it is, and the other side is locked until the turn is over.\n\nPARTY MODES\nQuick Party: one tap and the game picks random mini games until somebody has enough wins for the cup.\nTourney: a knockout bracket for 3 or 4 players. Pass the phone between duels and crown a champion.\nSession score: every rematch keeps the score going so the rivalry never ends.\n\nMEET THE HEROES\nPick your critter, your hat and your color. Momo the bunny and Tiko the bear lead a cast of 20 round, squishy critters: frogs, foxes, owls, robots, dragons and more, plus hats from a chef hat to a pirate hat and 16 colors including Gold and Rainbow. Your hero looks the same in every game.\n\nEARN AND UNLOCK\nWin games to earn coins. Spend them on new mini games, critters, hats and colors. Want to test a locked game first? Watch a short video and play it once.\n\nWHY YOU WILL LOVE IT\nBig simple controls anyone can learn in seconds.\nLively music and punchy sound effects.\nBright, juicy art with confetti, slow motion finishes and happy critters.\nWorks offline, great for car rides, waiting rooms and family nights.\n\nOptional purchases: coin packs, Remove Ads, and Unlock Everything (every game, critter, hat and color with no ads).\n\nWarning: may cause loud rematches.\n\nTerms of Use: https://dohalo.com/eula.html\nPrivacy Policy: https://dohalo.com/privacy.html",
+  "genres": [
+   "Games",
+   "Family"
+  ],
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/4e/4b/8f4e4b79-d525-ec15-bbec-9e83b674d529/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "minimum": "16.0",
+  "name": "Pillow Clash: 2 Player Games",
+  "released": "2026-12-24",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/08/d0/4908d07a-706e-6646-f241-6162fb3b4aaf/01_pillow.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/4b/fa/364bfae7-55e6-2d36-f213-42d7d6c77561/02_hoops.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/f4/09/c0f40989-f6fa-28ce-9412-8a7efb1526be/03_you_win.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/3c/26/793c265a-787a-1188-220c-0bd9b627e0ad/04_candy_lick.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/e2/03/47e20335-06eb-d729-d7e6-f6075757d4c4/05_archery.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/ce/9d/01ce9d3a-751c-6c91-1c97-fe7d61ff1196/06_sumo.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/d7/f9/d0d7f9f8-bc7f-4ccb-50bc-f41242af5e90/07_bumper_soccer.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/fd/e6/26fde686-b741-ac07-f78a-f057213bf03a/08_mini_games.png/320x480bb.jpg"
+  ],
+  "updated": "2026-12-24",
+  "version": "1.0"
  }
 }

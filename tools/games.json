@@ -40,6 +40,10 @@
     "Pets"
    ],
    [
+    "sport",
+    "Sports"
+   ],
+   [
     "puzzle",
     "Puzzle"
    ],
@@ -111,6 +115,14 @@
   {"id": "6846420334", "slug": "gang-city", "subtitle": "Steal Cars, Rule the Streets", "kind": "Open world", "types": ["craft", "action", "driving"], "credits": "credits-crime-city.html", "shots": [3, 2, 4, 6, 9], "color": "#5e1f8f"},
   {"id": "6845999871", "slug": "blocky-city-teen-craft", "subtitle": "Build, Drive, Work and Party", "kind": "Open world", "types": ["craft", "life", "driving"], "credits": "credits-blocky-city.html", "shots": [1, 8, 4, 7, 10, 3], "color": "#0b6884"},
   {"id": "6835647122", "slug": "speed-bump-wreck-lab", "subtitle": "Car Crash Traps and Derby", "kind": "Crash racing", "types": ["driving"], "credits": "credits.html", "portrait": true, "iap": false, "shots": [1, 2, 3, 4, 5, 6], "color": "#2c3140"},
+  {"id": "6851732551", "slug": "project-wheelie-moto-life-3d", "name": "Project Wheelie: Moto Life 3D", "subtitle": "Motorcycle Stunts & City Rider", "kind": "Motorbikes", "types": ["driving", "action"], "credits": "", "shots": [1, 2, 4, 6, 7, 5], "color": "#a63d12"},
+  {"id": "6851732598", "slug": "windwardens-dunefield", "name": "Windwardens: Dunefield", "subtitle": "Open World Anime Action RPG", "kind": "Anime role play", "types": ["adventure", "action"], "credits": "", "shots": [1, 2, 3, 4, 5, 6], "color": "#4a3a86"},
+  {"id": "6851732712", "slug": "super-football-soccer-heroes", "name": "Super Football: Soccer Heroes", "subtitle": "Flying Shots, Cups & Online", "kind": "Superhero football", "types": ["sport", "action"], "credits": "", "shots": [1, 2, 3, 4, 5, 6], "color": "#8a1f14"},
+  {"id": "6851732596", "slug": "football-kick-soccer-star-3d", "name": "Football Kick: Soccer Star 3D", "subtitle": "Super Shots, Career & Penalty", "kind": "Football", "types": ["sport"], "credits": "", "portrait": true, "shots": [1, 2, 3, 4, 5], "color": "#1d3f9e"},
+  {"id": "6851723726", "slug": "underwater-adventure-survival", "name": "Underwater Adventure: Survival", "subtitle": "Dive, Craft & Build Sea Bases", "kind": "Survival", "types": ["adventure", "build"], "credits": "", "shots": [1, 2, 3, 4, 5, 6], "color": "#0a4c68"},
+  {"id": "6851723782", "slug": "sky-rolling-balls-ball-run-3d", "name": "Sky Rolling Balls: Ball Run 3D", "subtitle": "Keep Going, Race and Balance", "kind": "Rolling ball", "types": ["action"], "credits": "", "portrait": true, "shots": [1, 2, 3, 4, 5], "color": "#0f5f9f"},
+  {"id": "6851723819", "slug": "tricky-puzzle-brain-test-game", "name": "Tricky Puzzle: Brain Test Game", "subtitle": "Funny IQ Riddles & Story Quiz", "kind": "Brain teaser", "types": ["puzzle"], "credits": "", "portrait": true, "shots": [1, 2, 3, 4, 5], "color": "#8f4a00"},
+  {"id": "6851723733", "slug": "chess-online-play-and-learn", "name": "Chess Online: Play and Learn", "subtitle": "Puzzles, Coach & 3D Board Game", "kind": "Board game", "types": ["puzzle", "strategy"], "credits": "", "portrait": true, "shots": [1, 2, 3, 4, 5], "color": "#0f4a45"},
   {"id": "6851397143", "slug": "clash-of-fighters-anime-brawl", "name": "Clash of Fighters: Anime Brawl", "subtitle": "3v3 Arcade Fighting Game", "kind": "Fighting", "types": ["action"], "credits": "", "shots": [1, 3, 5, 4, 7, 2], "color": "#8c1420"},
   {"id": "6851169861", "slug": "ember-kingdom-royal-puzzle", "name": "Ember Kingdom: Royal Puzzle", "subtitle": "Match 3 & Restore the Castle", "kind": "Match 3 puzzle", "types": ["puzzle"], "credits": "", "portrait": true, "shots": [4, 1, 2, 7, 3], "color": "#0c5f3f"},
   {"id": "6848830432", "slug": "mira-world-town-life-games", "name": "Mira World: Town Life Games", "subtitle": "Pretend Play House & Stories", "kind": "Pretend play", "types": ["life"], "credits": "credits-mira-world.html", "shots": [1, 2, 3, 4, 5, 6], "color": "#7445bd"},

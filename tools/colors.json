@@ -19,6 +19,11 @@
   "live": true,
   "pale": "#ebf7ee"
  },
+ "chess-online-play-and-learn": {
+  "deep": "#0f4a45",
+  "live": false,
+  "pale": "#edf6f4"
+ },
  "clash-of-fighters-anime-brawl": {
   "deep": "#8c1420",
   "live": false,
@@ -179,6 +184,11 @@
   "live": false,
   "pale": "#ebf7f0"
  },
+ "football-kick-soccer-star-3d": {
+  "deep": "#1d3f9e",
+  "live": false,
+  "pale": "#eff4fe"
+ },
  "gang-city": {
   "deep": "#5e1f8f",
   "live": true,
@@ -231,13 +241,23 @@
  },
  "pillow-clash-2-player-games": {
   "deep": "#b8202b",
-  "live": false,
+  "live": true,
   "pale": "#fdf0ef"
  },
  "planet-smash-destruction-3d": {
   "deep": "#16206b",
   "live": true,
   "pale": "#f0f3fc"
+ },
+ "project-wheelie-moto-life-3d": {
+  "deep": "#a63d12",
+  "live": false,
+  "pale": "#fdf0ec"
+ },
+ "sky-rolling-balls-ball-run-3d": {
+  "deep": "#0f5f9f",
+  "live": false,
+  "pale": "#ecf5fe"
  },
  "speed-bump-wreck-lab": {
   "deep": "#2c3140",
@@ -254,6 +274,11 @@
   "live": false,
   "pale": "#f2f2fd"
  },
+ "super-football-soccer-heroes": {
+  "deep": "#8a1f14",
+  "live": false,
+  "pale": "#fdf0ee"
+ },
  "superhero-craft-city-rescue": {
   "deep": "#b51f2e",
   "live": true,
@@ -263,5 +288,20 @@
   "deep": "#24407a",
   "live": false,
   "pale": "#eff4fc"
+ },
+ "tricky-puzzle-brain-test-game": {
+  "deep": "#8f4a00",
+  "live": false,
+  "pale": "#fef1e8"
+ },
+ "underwater-adventure-survival": {
+  "deep": "#0a4c68",
+  "live": false,
+  "pale": "#ecf5fb"
+ },
+ "windwardens-dunefield": {
+  "deep": "#4a3a86",
+  "live": false,
+  "pale": "#f3f2fe"
  }
 }
