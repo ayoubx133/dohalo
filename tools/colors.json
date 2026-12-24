@@ -271,7 +271,7 @@
  },
  "street-coast-car-racing-3d": {
   "deep": "#3f1f9c",
-  "live": false,
+  "live": true,
   "pale": "#f2f2fd"
  },
  "super-football-soccer-heroes": {
