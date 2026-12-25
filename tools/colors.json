@@ -26,7 +26,7 @@
  },
  "clash-of-fighters-anime-brawl": {
   "deep": "#8c1420",
-  "live": false,
+  "live": true,
   "pale": "#fdf0ef"
  },
  "craft-battle-island-survival": {
@@ -211,12 +211,12 @@
  },
  "mira-world-town-life-games": {
   "deep": "#7445bd",
-  "live": false,
+  "live": true,
   "pale": "#f5f1ff"
  },
  "naya-world-my-life": {
   "deep": "#1d7040",
-  "live": false,
+  "live": true,
   "pale": "#ebf7ee"
  },
  "neon-stickman-duel": {
