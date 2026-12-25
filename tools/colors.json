@@ -291,7 +291,7 @@
  },
  "tricky-puzzle-brain-test-game": {
   "deep": "#8f4a00",
-  "live": false,
+  "live": true,
   "pale": "#fef1e8"
  },
  "underwater-adventure-survival": {
