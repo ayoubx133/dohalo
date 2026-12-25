@@ -21,7 +21,7 @@
  },
  "chess-online-play-and-learn": {
   "deep": "#0f4a45",
-  "live": false,
+  "live": true,
   "pale": "#edf6f4"
  },
  "clash-of-fighters-anime-brawl": {

@@ -1343,5 +1343,33 @@
   ],
   "updated": "2026-12-25",
   "version": "1.0"
+ },
+ "6851723733": {
+  "age": "9+",
+  "bytes": 27380736,
+  "description": "Take a seat, the lamps are on and the board is ready. This is a chess club for everybody: for your first move and for your thousandth game.\n\nPLAY ONLINE\n- One tap and the search for a real opponent starts: 1, 3, 5 or 10 minutes\n- Invite a friend or share a room number\n- A small cup for three or four players\n- Online points and a world ranking\n- Only friendly ready made words, no open chat\n- Uses Game Center, no extra account\n\nPLAY YOUR WAY\n- 32 club members with their own faces, homes and styles, from gentle to tough\n- Tock is always about as strong as you are\n- With or without a clock, two people on one phone, or blindfold\n- Chess 960, King of the Hill and Three Checks\n- Switch between a flat board and a real 3D board at any moment\n\nLEARN WITH A COACH\n- The coach explains every move and warns you before a big mistake\n- 60 interactive lessons, 12 openings with their plans and 24 endgames with a goal\n- After the game see your accuracy, your best moves and the moment that decided it, then try again from there\n\n4,208 PUZZLES\n- 15 themes, from the first mate in one to deep ideas\n- Rush against the clock, three lives, perfect series and a puzzle of the day\n- Every puzzle comes from our own games and has one solution\n\nMAKE IT YOURS\n- 14 boards, drawn pieces and three sets for 3D made of wood, stone and brass\n- Seven club rooms with their own sounds\n- Medals, a daily gift and a streak of days\n- Everything except online games plays offline\n\nFree to play with ads. Optional in app purchases: coin packs, a Starter Chest, No Ads and Unlock Everything. No Ads and Unlock Everything are bought once and can be restored.\n\nWho is your favourite member of the club? Write to us from the settings page. We read every message!\n\nTerms of Use: https://dohalo.com/eula.html\nPrivacy Policy: https://dohalo.com/privacy.html",
+  "genres": [
+   "Games",
+   "Entertainment",
+   "Board",
+   "Strategy"
+  ],
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/03/c3/f903c334-d0fe-8bd3-9af5-e08620674e08/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "minimum": "16.0",
+  "name": "Chess Online: Play and Learn",
+  "released": "2026-12-25",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/6e/9e/006e9ed1-451c-a363-d2e6-5dc0fb898a67/1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/8e/cb/028ecbda-5cbc-aa8f-27bc-7450ed42cc0e/2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/f3/92/91f392eb-7820-0bbf-96b6-02aa8e586e17/3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/00/5a/22005a85-ba95-40b7-b7d9-9d99d2e9d1e0/4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/0e/b3/ac0eb31a-4df5-5c98-b51d-8ce8bbe6a7d1/5.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/23/ef/5b23efae-b724-98c1-60d5-75c88f0268e5/6.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/32/46/7c324638-1610-9c67-cd87-cb0e1c6a72d0/7.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/14/48/3a14484e-d35c-b7f0-2a7e-b3992155b3e5/8.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/f6/c5/fef6c553-2ec8-899a-d744-4b3e8c221f2e/9.jpg/320x480bb.jpg"
+  ],
+  "updated": "2026-12-25",
+  "version": "1.0"
  }
 }
