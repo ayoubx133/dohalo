@@ -6,7 +6,7 @@
  },
  "candy-swing-feed-the-pet": {
   "deep": "#0f6db5",
-  "live": false,
+  "live": true,
   "pale": "#ecf4fd"
  },
  "capybara-kobi-talking-pet": {
