@@ -11,7 +11,7 @@
  },
  "capybara-kobi-talking-pet": {
   "deep": "#0a6e78",
-  "live": false,
+  "live": true,
   "pale": "#eaf6f8"
  },
  "casablanca-craft-crime-world": {
