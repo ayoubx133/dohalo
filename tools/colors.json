@@ -251,12 +251,12 @@
  },
  "project-wheelie-moto-life-3d": {
   "deep": "#a63d12",
-  "live": false,
+  "live": true,
   "pale": "#fdf0ec"
  },
  "sky-rolling-balls-ball-run-3d": {
   "deep": "#0f5f9f",
-  "live": false,
+  "live": true,
   "pale": "#ecf5fe"
  },
  "speed-bump-wreck-lab": {
@@ -296,12 +296,12 @@
  },
  "underwater-adventure-survival": {
   "deep": "#0a4c68",
-  "live": false,
+  "live": true,
   "pale": "#ecf5fb"
  },
  "windwardens-dunefield": {
   "deep": "#4a3a86",
-  "live": false,
+  "live": true,
   "pale": "#f3f2fe"
  }
 }
