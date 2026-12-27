@@ -184,6 +184,11 @@
   "live": true,
   "pale": "#ebf7f0"
  },
+ "find-a-parking-place-car-game": {
+  "deep": "#0f4f8f",
+  "live": true,
+  "pale": "#ecf4fe"
+ },
  "football-kick-soccer-star-3d": {
   "deep": "#1d3f9e",
   "live": false,
@@ -198,6 +203,11 @@
   "deep": "#c21873",
   "live": true,
   "pale": "#ffeff4"
+ },
+ "god-of-monsters-titan-fight": {
+  "deep": "#7a1f12",
+  "live": true,
+  "pale": "#fef0ed"
  },
  "grandma-horror-hide-and-escape": {
   "deep": "#231f2b",
