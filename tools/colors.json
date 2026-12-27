@@ -224,6 +224,11 @@
   "live": true,
   "pale": "#feeff5"
  },
+ "nog-throw-hit-the-sandal": {
+  "deep": "#8a3b12",
+  "live": true,
+  "pale": "#fdf1eb"
+ },
  "one-block-craft-sky-island": {
   "deep": "#6a4bb0",
   "live": true,
