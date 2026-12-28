@@ -284,6 +284,11 @@
   "live": true,
   "pale": "#ecf5fe"
  },
+ "slam-caps-flip-cards-battle": {
+  "deep": "#6a2aa0",
+  "live": true,
+  "pale": "#f6f1fe"
+ },
  "speed-bump-wreck-lab": {
   "deep": "#2c3140",
   "live": true,
@@ -301,7 +306,7 @@
  },
  "super-football-soccer-heroes": {
   "deep": "#8a1f14",
-  "live": false,
+  "live": true,
   "pale": "#fdf0ee"
  },
  "superhero-craft-city-rescue": {
