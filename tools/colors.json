@@ -214,6 +214,11 @@
   "live": true,
   "pale": "#f4f3f6"
  },
+ "hop-street-hopscotch-jump": {
+  "deep": "#0d5a8c",
+  "live": true,
+  "pale": "#eaf5fe"
+ },
  "mallow-virtual-pet": {
   "deep": "#b8235f",
   "live": true,

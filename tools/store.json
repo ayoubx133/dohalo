@@ -1662,5 +1662,34 @@
   ],
   "updated": "2026-12-27",
   "version": "1.0"
+ },
+ "6852427575": {
+  "age": "9+",
+  "bytes": 266054656,
+  "description": "The street game of the whole world, alive again. Throw your stone, hop over it, turn around and bring it home. One thumb is enough. Your balance is another story.\n\nONE THUMB, REAL HOPSCOTCH\n- Every round begins with the throw: swipe, watch the arc, hit the number\n- Tap to hop on one foot, hold to land on both\n- Turn around at the end, pick up your stone and hop home\n- Hop exactly on the beat and the music grows with your streak\n- Touch the line and you are out\n\nCHOOSE YOUR CITY\n- Morocco: the street at home, blue stairs, the harbour, the big square, the roofs at night, a ferry in the storm and an open train\n- New York, Los Angeles, Paris, Tokyo at night and Rio, each with its own street, its own court and its own song\n- All six are open from the first day\n\nALWAYS A NEW COURT\n- 180 rounds, and each chapter brings something new\n- Plane, snail, sun, boat, wave, cat, tower, kite and a chalk dragon\n- Stairs that climb, chalk mouths that snap, rain, wind and a sea that comes closer\n- Rivals with their own style at the end of every chapter\n\nFRIENDS AND WAYS TO PLAY\n- Online with two to five players through Game Center, side by side on the same court\n- Nobody there? Race three computer friends at once\n- A duel for two on one phone, with houses as in the real rules\n- Draw your own court and send it to a friend\n- Court of the day, the same for everybody\n- Endless courts with a world ranking\n- Collect friends, clothes, chalk colours and stones\n\nFree to play with ads. Optional in app purchases: coin packs, a Starter Pack, No Ads, Unlock Everything and the Street Club. No Ads, Unlock Everything and the Starter Pack are bought once and can be restored.\n\nStreet Club: a monthly subscription. No ads between rounds, 150 coins on every day you play, a silver moon stone, and the chest gives double. The price is shown in the game before you buy. It is charged to your Apple account and renews every month until you cancel, at least 24 hours before the end of the period, in the settings of your Apple account.\nTerms of Use: https://dohalo.com/eula.html\nPrivacy Policy: https://dohalo.com/privacy.html",
+  "genres": [
+   "Games",
+   "Casual",
+   "Music",
+   "Entertainment"
+  ],
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/27/85/092785fe-2800-2e5e-8c33-a6923181bced/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "minimum": "16.0",
+  "name": "Hop Street: Hopscotch Jump",
+  "released": "2026-12-28",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/ea/5e/9fea5ee9-c040-dee2-ae6c-a3d0d9f3c252/1.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/13/d5/7c13d574-e77b-d137-9bc3-3d836280a65e/2.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/41/65/3b4165d6-826e-164e-3538-1ba9b9564d5d/3.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/46/13/db4613c0-e3fc-70ba-50f4-5f616fadb59c/4.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/3a/f6/463af6b0-d0b6-0151-852e-c36132ff0690/5.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/0e/66/aa0e661a-bcce-e1b7-b23b-817a32ad98c5/6.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/5a/aa/f25aaa95-e819-73f4-405a-904541b2024d/7.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/f3/9b/8df39be6-de87-fc3a-d6e6-cf83cfb884ec/8.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/72/85/3f7285e3-f885-8414-a260-24559a8d3eda/9.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/1f/66/bb1f6667-b726-9116-4dc1-40e1fc002143/10.jpg/320x480bb.jpg"
+  ],
+  "updated": "2026-12-28",
+  "version": "1.0"
  }
 }
